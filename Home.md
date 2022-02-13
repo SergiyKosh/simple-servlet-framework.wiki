@@ -4,6 +4,11 @@ This project is being developed for the my learning and simplify web development
 
 If you want to develop web applications but can't use Spring Framework - you can pull this project and write Spring-style code using Servlet's
 
+This project has 3 modules:
+1. Core
+2. MVC
+3. Data
+
 ## Tech stack
 - Java 11
 - Jakarta Servlet as Core
