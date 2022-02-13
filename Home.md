@@ -5,9 +5,9 @@ This project is being developed for the my learning and simplify web development
 If you want to develop web applications but can't use Spring Framework - you can pull this project and write Spring-style code using Servlet's
 
 This project has 3 modules:
-1. Core
-2. MVC
-3. Data
+1. Core(context, annotations @Component, @Service, @Autowired)
+2. MVC(dispatcher servlet, CORS filter, model, controllers, mappings, @PathVariable annotation)
+3. Data(connection pool, @ComponentDao annotation, data source, connection factory)
 
 ## Tech stack
 - Java 11
